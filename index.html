@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bocão Hamburgueria Gourmet Menu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: black;
+            color: orange;
+        }
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .category {
+            width: 100%;
+            border-bottom: 2px solid orange;
+            margin-bottom: 20px;
+        }
+        .burger {
+            flex: 1 1 calc(20% - 20px);
+            background-color: #222;
+            margin: 10px;
+            padding: 10px;
+            border: 1px solid orange;
+            border-radius: 5px;
+        }
+        @media (max-width: 768px) {
+            .burger {
+                flex: 1 1 calc(50% - 20px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Bocão Hamburgueria Gourmet</h1>
+    <div class="menu">
+        <h2>Categories:</h2>
+        <div class="category">
+            <h3>Burgers Beef</h3>
+            <div class="burger">Cheeseburger</div>
+            <div class="burger">Bacon Burger</div>
+            <div class="burger">Mushroom Burger</div>
+            <div class="burger">BBQ Burger</div>
+            <div class="burger">Spicy Burger</div>
+        </div>
+        <div class="category">
+            <h3>Burgers Chicken</h3>
+            <div class="burger">Grilled Chicken Burger</div>
+            <div class="burger">Crispy Chicken Burger</div>
+            <div class="burger">BBQ Chicken Burger</div>
+            <div class="burger">Spicy Chicken Burger</div>
+            <div class="burger">Buffalo Chicken Burger</div>
+        </div>
+        <div class="category">
+            <h3>Burgers Veggie</h3>
+            <div class="burger">Veggie Burger</div>
+            <div class="burger">Mushroom Veggie Burger</div>
+            <div class="burger">Bean Burger</div>
+            <div class="burger">Grilled Veggie Burger</div>
+            <div class="burger">Falafel Burger</div>
+        </div>
+        <div class="category">
+            <h3>Burgers Fish</h3>
+            <div class="burger">Salmon Burger</div>
+            <div class="burger">Tuna Burger</div>
+            <div class="burger">Fish Stick Burger</div>
+            <div class="burger">Shrimp Burger</div>
+            <div class="burger">Spicy Fish Burger</div>
+        </div>
+        <div class="category">
+            <h3>Specialty Burgers</h3>
+            <div class="burger">Double Meat Burger</div>
+            <div class="burger">Mac and Cheese Burger</div>
+            <div class="burger">Breakfast Burger</div>
+            <div class="burger">Pizza Burger</div>
+            <div class="burger">The Ultimate Burger</div>
+        </div>
+    </div>
+    <script>
+        // JavaScript for managing the shopping cart and custom items
+    </script>
+</body>
+</html>
